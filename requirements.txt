@@ -1,0 +1,12 @@
+numpy
+opencv-python
+pillow
+matplotlib
+pandas
+plotly
+streamlit>=1.36
+# voice (pick one; any works):
+pyttsx3     # offline
+gTTS        # online, Google voice
+# edge-tts  # online, Microsoft neural voice
+# system: ffmpeg, espeak-ng  (sudo apt install ffmpeg espeak-ng libespeak-ng1)
